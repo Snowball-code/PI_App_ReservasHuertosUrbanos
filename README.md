@@ -1,11 +1,10 @@
-# Sistema de Gestión de reservas de Huertos Urbanos Municipales
+# Sistema de Gestión de Huertos Urbanos Municipales
 
-Proyecto Intermodular de 2º DAW
-Soraya Garcés Fernández
+Proyecto Intermodular de 2º DAW (IES Severo Ochoa, curso 2026/2027). Autora: Soraya Garcés Fernández.
 
 ## Descripción
 
-Aplicación web para gestionar reservas de huertos urbanos municipales. Está pensada como un sistema configurable por huerto.
+Aplicación web para gestionar huertos urbanos municipales. Está pensada como un sistema configurable por huerto y usa el Huerto Urbano Travalón (Elche) como caso de estudio.
 
 ## Problema que pretende resolver
 
@@ -27,7 +26,7 @@ HTML, Bootstrap y JavaScript en el cliente; PHP con PDO en el servidor; MySQL/Ma
 
 ## Estado actual
 
-Fase 3 (planificación de la ejecución). Todavía no hay código de la aplicación: el repositorio contiene la documentación de planificación.
+Fase 4 (seguimiento y control, e identidad visual). Todavía no hay código de la aplicación: el repositorio contiene la documentación de planificación y de seguimiento.
 
 ## Documentación
 
@@ -38,6 +37,9 @@ Fase 3 (planificación de la ejecución). Todavía no hay código de la aplicaci
 - [Decisiones](docs/decisiones.md)
 - [Seguimiento semanal](docs/seguimiento.md)
 - [Arquitectura preliminar](docs/tecnica/arquitectura.md)
+- [Control de solapamientos (bloqueo y restricciones)](docs/tecnica/control-solapamientos.md)
+- [Control de calidad y seguimiento (Fase 4)](docs/control-calidad/README.md)
+- [Tablero de tareas: cómo se organiza](docs/tablero-tareas-iniciales.md)
 
 ## Datos y seguridad
 
