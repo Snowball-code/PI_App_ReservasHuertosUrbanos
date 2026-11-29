@@ -22,8 +22,8 @@ Título del issue: `Txx nombre`. Etiquetas: `tarea` y la de su fase.
 | T02 | Redactar el plan de ejecución | fase-3 | 3–7 nov | 7 h | T01 | Documento con los 11 apartados y tablas completas. | Hecha |
 | T03 | Elaborar el diagrama de Gantt | fase-3 | 6–7 nov | 2 h | T02 | Gantt legible en el PDF y guardado en docs/cronograma/. | Hecha |
 | T04 | Grabar el vídeo y entregar la Fase 3 | fase-3 | 7–8 nov | 4 h | T01, T02, T03 | PDF entregado en Aules con los enlaces funcionando. | Hecha |
-| T05 | Diseñar el modelo de datos y el script SQL | fase-4 | 25 nov–2 dic | 6 h | T01 | Diagrama entidad-relación en docs/ y script que crea la base de datos sin errores. | En revisón |
-| T06 | Preparar el entorno local, el esqueleto PHP y la cuenta de hosting | fase-4 | 25 nov-2 dic | 4 h | T01 | Página de prueba que lista una tabla en local y en el hosting, y hoja con los límites del hosting. | En revisión |
+| T05 | Diseñar el modelo de datos y el script SQL | fase-4 | 25 nov–2 dic | 6 h | T01 | Diagrama entidad-relación en docs/ y script que crea la base de datos sin errores. | Hecha |
+| T06 | Preparar el entorno local, el esqueleto PHP y la cuenta de hosting | fase-4 | 25 nov-2 dic | 4 h | T01 | Página de prueba que lista una tabla en local y en el hosting, y hoja con los límites del hosting. | Hecha |
 | T07 | Crear la guía visual y el prototipo de pantallas | fase-4 | 10–17 nov | 7 h | — | Prototipo navegable con 5 pantallas y guía visual justificada. | Hecha |
 | T08 | Elaborar los documentos de seguimiento y calidad | fase-4 | 16–20 nov | 6 h | T02 | Documentos y plantillas en docs/control-calidad/ listos para usar. | Hecha |
 | T09 | Entregar la Fase 4 (documento y vídeo) | fase-4 | 19–22 nov | 5 h | T07, T08 | PDF y vídeo entregados con el enlace comprobado. | Hecha |
