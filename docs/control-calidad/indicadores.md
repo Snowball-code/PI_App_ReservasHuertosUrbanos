@@ -16,6 +16,6 @@ Se rellena las dos últimas columnas en cada revisión.
 | IND10 Accesibilidad | Uso con teclado y contraste (RNF06) | Auditoría con Lighthouse y prueba solo con teclado (CP16) | Puntuación de 90 o más; formularios usables con teclado | En T24 |  |  |
 | IND11 Rendimiento | Tiempo de respuesta (RNF04) | Cronometrar la consulta de disponibilidad con 200 parcelas y 1.000 reservas (CP15) | Menos de 2 segundos | En T24 |  |  |
 | IND12 Tratamiento de errores | Mensajes al usuario | Provocar errores (datos inválidos, base de datos no disponible) y leer los mensajes | Mensajes comprensibles y sin trazas técnicas | En T24 |  |  |
-| IND13 Ritmo respecto al cronograma | Avance del plan | Comparar horas reales y previstas y tareas hechas frente al Gantt (revisión semanal) | Desviación de 20 % o menos por fase | Cada domingo | 40 % de desviación (20 h de 30) | 22/11/2026 |
+| IND13 Ritmo respecto al cronograma | Avance del plan | Comparar horas reales y previstas y tareas hechas frente al Gantt (revisión semanal) | Desviación de 20 % o menos por fase | Cada domingo | 0 % T05 y T06 hechas; T10 en curso | 06/12/2026 |
 | IND14 Incidencias críticas abiertas | Calidad de cada entrega | Contar las incidencias de gravedad crítica o alta abiertas en GitHub Issues | 0 abiertas al entregar cada fase | Antes de cada entrega |  |  |
 | IND15 Cobertura de requisitos esenciales | Cumplimiento del alcance | Contar los requisitos RF01–RF14 con su prueba en estado Superada (matriz del apartado 11) | 90 % o más en la Fase 7; 100 % en la Fase 8 | Al cerrar las fases 7 y 8 |  |  |

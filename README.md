@@ -26,7 +26,7 @@ HTML, Bootstrap y JavaScript en el cliente; PHP con PDO en el servidor; MySQL/Ma
 
 ## Estado actual
 
-Fase 4 (seguimiento y control, e identidad visual). Todavía no hay código de la aplicación: el repositorio contiene la documentación de planificación y de seguimiento.
+Fase 5: T10 (Implementar el registro, el acceso y los roles) en curso
 
 ## Documentación
 
