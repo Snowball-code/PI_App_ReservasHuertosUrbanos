@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Huerta Común</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+<header>
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Huerta Común</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="reservar.html">Reservar</a></li>
+        <li class="nav-item"><a class="nav-link" href="mis-reservas.html">Mis reservas</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-outline-primary" href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="flex-grow-1">
+  <!-- Carousel -->
+  <div id="portada" class="carousel slide" data-bs-ride="carousel" aria-label="Presentación de Huerta Común">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#portada" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+      <button type="button" data-bs-target="#portada" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+      <button type="button" data-bs-target="#portada" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/slide1.svg" class="d-block w-100" alt="Bancales de un huerto urbano al amanecer">
+          <div class="carousel-caption hc-caption d-none d-sm-block">
+            <h2 class="h4">Reserva sin papeleo</h2>
+            <p class="mb-0">Maquinaria, riego y zonas comunes desde el móvil.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/slide2.svg" class="d-block w-100" alt="Pabellón comunitario junto a las parcelas">
+          <div class="carousel-caption hc-caption d-none d-sm-block">
+            <h2 class="h4">Solicita tu parcela</h2>
+            <p class="mb-0">Un baremo claro y transparente para todos los vecinos.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/slide3.svg" class="d-block w-100" alt="Acequia de riego entre las parcelas">
+          <div class="carousel-caption hc-caption d-none d-sm-block">
+            <h2 class="h4">Comparte los recursos</h2>
+            <p class="mb-0">Sin solapamientos: cada franja tiene un único turno.</p>
+          </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#portada" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#portada" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <div class="container">
+    <!-- Qué es -->
+    <section class="row align-items-center g-4 py-5" aria-labelledby="que-es">
+      <div class="col-lg-7">
+        <!-- RA2.b: ESTILO DIRECTO. Su equivalente en la hoja externa es la clase .hc-titulo de styles.css -->
+        <h1 id="que-es" class="display-5" style="color:#2F6B3C; font-weight:700;">Los huertos urbanos de tu barrio, sin papeleo</h1>
+        <p class="lead">Huerta Común es una aplicación web para que las asociaciones que gestionan huertos urbanos municipales reciban solicitudes de parcela, calculen el baremo y gestionen las reservas de maquinaria, riego y zonas comunes.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-primary btn-lg" href="reservar.html">Reservar un recurso</a>
+          <a class="btn btn-outline-primary btn-lg" href="acceso.html">Iniciar sesión</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 hc-titulo">La necesidad que cubre</h2>
+            <p class="mb-0">Hoy las solicitudes, el baremo y las reservas se gestionan con PDF, correos y hojas de cálculo. Eso sobrecarga a las personas voluntarias y resta transparencia a los vecinos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A quién va dirigido -->
+    <section class="pb-4" aria-labelledby="para-quien">
+      <h2 id="para-quien" class="hc-titulo mb-4">¿A quién va dirigido?</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col"><div class="card h-100"><div class="card-body">
+          <i class="bi bi-people fs-2 text-primary" aria-hidden="true"></i>
+          <h3 class="h5 mt-2">Vecinos y vecinas</h3>
+          <p>Consultan la disponibilidad, reservan maquinaria o riego y solicitan una parcela.</p>
+          <a href="reservar.html" class="btn btn-primary">Reservar</a>
+        </div></div></div>
+        <div class="col"><div class="card h-100"><div class="card-body">
+          <i class="bi bi-clipboard-check fs-2 text-primary" aria-hidden="true"></i>
+          <h3 class="h5 mt-2">Coordinación del huerto</h3>
+          <p>Revisan las solicitudes ordenadas por baremo, adjudican parcelas y administran los recursos.</p>
+          <a href="acceso.html" class="btn btn-outline-primary">Acceder</a>
+        </div></div></div>
+        <div class="col"><div class="card h-100"><div class="card-body">
+          <i class="bi bi-bank fs-2 text-primary" aria-hidden="true"></i>
+          <h3 class="h5 mt-2">Técnicos municipales</h3>
+          <p>Consultan datos de ocupación y el histórico de adjudicaciones, solo en modo lectura.</p>
+          <a href="acceso.html" class="btn btn-outline-primary">Acceder</a>
+        </div></div></div>
+      </div>
+    </section>
+
+    <!-- Qué se puede hacer -->
+    <section class="py-4" aria-labelledby="que-hacer">
+      <h2 id="que-hacer" class="hc-titulo mb-4">¿Qué puedes hacer?</h2>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3"><i class="bi bi-calendar-check fs-3 text-primary" aria-hidden="true"></i><h3 class="h6 mt-2">Ver la disponibilidad</h3><p class="mb-0">Un calendario con los días libres, completos y no disponibles.</p></div>
+        <div class="col-sm-6 col-lg-3"><i class="bi bi-tools fs-3 text-primary" aria-hidden="true"></i><h3 class="h6 mt-2">Reservar maquinaria</h3><p class="mb-0">Con un límite semanal para que todos puedan usarla.</p></div>
+        <div class="col-sm-6 col-lg-3"><i class="bi bi-droplet fs-3 text-primary" aria-hidden="true"></i><h3 class="h6 mt-2">Organizar el riego</h3><p class="mb-0">Turnos de riego sin solapamientos.</p></div>
+        <div class="col-sm-6 col-lg-3"><i class="bi bi-card-checklist fs-3 text-primary" aria-hidden="true"></i><h3 class="h6 mt-2">Solicitar una parcela</h3><p class="mb-0">Con el baremo calculado automáticamente.</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="hc-footer mt-5 py-4">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-5 d-flex align-items-center gap-2">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <p class="mb-0">Huerta Común · Reservas de huertos urbanos. Proyecto Intermodular de 2º DAW.</p>
+      </div>
+      <div class="col-md-4">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><a href="index.html">Inicio</a></li>
+          <li class="list-inline-item"><a href="reservar.html">Reservar</a></li>
+          <li class="list-inline-item"><a href="mis-reservas.html">Mis reservas</a></li>
+          <li class="list-inline-item"><a href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <a href="#" class="hc-social" aria-label="Instagram de Huerta Común"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="Facebook de Huerta Común"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="YouTube de Huerta Común"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · Huerta Común</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+<header>
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Huerta Común</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="reservar.html">Reservar</a></li>
+        <li class="nav-item"><a class="nav-link" href="mis-reservas.html">Mis reservas</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-outline-primary" href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="flex-grow-1">
+  <div class="container py-4">
+    <nav aria-label="Ruta de navegación" class="mb-3">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Iniciar sesión</li>
+      </ol>
+    </nav>
+    <h1 class="hc-titulo mb-4">Acceso a Huerta Común</h1>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <form class="card card-body shadow-sm" aria-label="Iniciar sesión">
+          <h2 class="h5">Ya tengo cuenta</h2>
+          <div class="mb-3"><label for="email-login" class="form-label">Correo electrónico</label><input id="email-login" type="email" class="form-control" autocomplete="email"></div>
+          <div class="mb-3"><label for="clave-login" class="form-label">Contraseña</label><input id="clave-login" type="password" class="form-control" autocomplete="current-password"></div>
+          <div class="form-check mb-3"><input id="recordar" type="checkbox" class="form-check-input"><label for="recordar" class="form-check-label">Recordarme en este equipo</label></div>
+          <button type="button" class="btn btn-primary">Entrar</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <form class="card card-body shadow-sm" aria-label="Crear cuenta">
+          <h2 class="h5">Soy nuevo o nueva</h2>
+          <div class="mb-3"><label for="nombre-alta" class="form-label">Nombre y apellidos</label><input id="nombre-alta" type="text" class="form-control" autocomplete="name"></div>
+          <div class="mb-3"><label for="email-alta" class="form-label">Correo electrónico</label><input id="email-alta" type="email" class="form-control" autocomplete="email"></div>
+          <div class="mb-3"><label for="clave-alta" class="form-label">Contraseña (mínimo 8 caracteres)</label><input id="clave-alta" type="password" class="form-control" autocomplete="new-password"></div>
+          <button type="button" class="btn btn-outline-primary">Crear cuenta</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="hc-footer mt-5 py-4">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-5 d-flex align-items-center gap-2">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <p class="mb-0">Huerta Común · Reservas de huertos urbanos. Proyecto Intermodular de 2º DAW.</p>
+      </div>
+      <div class="col-md-4">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><a href="index.html">Inicio</a></li>
+          <li class="list-inline-item"><a href="reservar.html">Reservar</a></li>
+          <li class="list-inline-item"><a href="mis-reservas.html">Mis reservas</a></li>
+          <li class="list-inline-item"><a href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <a href="#" class="hc-social" aria-label="Instagram de Huerta Común"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="Facebook de Huerta Común"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="YouTube de Huerta Común"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

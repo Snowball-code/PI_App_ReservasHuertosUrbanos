@@ -1,0 +1,71 @@
+/* ============================================================
+   Huerta Común | adaptación de Bootstrap 5 a la guía de estilo (F4B)
+   Solo se redefine lo imprescindible; el resto lo hace Bootstrap.
+   RA2.c: las variables siguientes salen de la guía de estilo.
+   ============================================================ */
+:root {
+  /* Paleta */
+  --hc-primario: #2F6B3C;        /* botones y cabecera */
+  --hc-primario-oscuro: #234F2D; /* hover */
+  --hc-secundario: #7BAE5A;      /* detalles */
+  --hc-acento: #A8531A;          /* avisos */
+  --hc-fondo: #F6F3E9;           /* fondo de pantalla */
+  --hc-blanco: #FFFFFF;          /* tarjetas y campos */
+  --hc-texto: #1F2A1F;
+  --hc-texto-suave: #4F5B4F;
+  /* Estados de reserva (color de fondo y de texto) */
+  --hc-disponible-bg: #DCEFE0;   --hc-disponible-tx: #1E6B34;
+  --hc-reservado-bg: #FBE8C8;    --hc-reservado-tx: #8A5300;
+  --hc-nodisp-bg: #E3E5DF;       --hc-nodisp-tx: #4F5B4F;
+  --hc-pendiente-bg: #FFF3B8;    --hc-pendiente-tx: #6B5200;
+  /* Tipografía */
+  --hc-fuente-titulos: 'Fraunces', Georgia, serif;
+  --hc-fuente-texto: 'Nunito Sans', system-ui, Arial, sans-serif;
+
+  /* Variables de Bootstrap que se sobrescriben (justificado: se usan los colores de la guía) */
+  --bs-primary: var(--hc-primario);
+  --bs-primary-rgb: 47, 107, 60;
+  --bs-body-bg: var(--hc-fondo);
+  --bs-body-color: var(--hc-texto);
+  --bs-body-font-family: var(--hc-fuente-texto);
+  --bs-link-color: var(--hc-primario);
+  --bs-link-hover-color: var(--hc-primario-oscuro);
+}
+
+h1, h2, h3, .navbar-brand { font-family: var(--hc-fuente-titulos); font-weight: 700; }
+
+/* Botón principal con los estados active / hover / disabled de la guía */
+.btn-primary {
+  --bs-btn-bg: var(--hc-primario);            --bs-btn-border-color: var(--hc-primario);
+  --bs-btn-hover-bg: var(--hc-primario-oscuro); --bs-btn-hover-border-color: var(--hc-primario-oscuro);
+  --bs-btn-active-bg: var(--hc-primario-oscuro); --bs-btn-active-border-color: var(--hc-primario-oscuro);
+  --bs-btn-disabled-bg: #E3E5DF;              --bs-btn-disabled-border-color: #E3E5DF;
+  --bs-btn-disabled-color: #6B746B;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--hc-primario);         --bs-btn-border-color: var(--hc-primario);
+  --bs-btn-hover-bg: var(--hc-primario);      --bs-btn-hover-border-color: var(--hc-primario);
+  --bs-btn-active-bg: var(--hc-primario-oscuro); --bs-btn-active-border-color: var(--hc-primario-oscuro);
+}
+.pagination { --bs-pagination-active-bg: var(--hc-primario); --bs-pagination-active-border-color: var(--hc-primario); --bs-pagination-color: var(--hc-primario); }
+
+/* Insignias de estado: no existen en Bootstrap con estos colores */
+.hc-estado { font-weight: 600; }
+.hc-estado-disponible { background: var(--hc-disponible-bg); color: var(--hc-disponible-tx); }
+.hc-estado-reservado  { background: var(--hc-reservado-bg);  color: var(--hc-reservado-tx); }
+.hc-estado-nodisp     { background: var(--hc-nodisp-bg);     color: var(--hc-nodisp-tx); }
+.hc-estado-pendiente  { background: var(--hc-pendiente-bg);  color: var(--hc-pendiente-tx); }
+
+/* Texto de los pies de las imágenes del carrusel: fondo oscuro para que se lea sobre la ilustración */
+.hc-caption { background: rgba(31, 42, 31, 0.78); border-radius: .5rem; padding: .75rem 1rem; }
+
+/* Pie de página */
+.hc-footer { background: var(--hc-primario-oscuro); color: #FFFFFF; }
+.hc-footer a { color: #FFFFFF; }
+.hc-social { font-size: 1.5rem; margin-left: .75rem; }
+
+/* RA2.b: estilo directo (en index.html, atributo style) y su equivalente en la hoja externa */
+.hc-titulo { color: var(--hc-primario); font-weight: 700; }
+
+/* Hueco reservado para el calendario que se programará en F5B */
+.hc-calendario-vacio { min-height: 280px; border: 2px dashed var(--hc-secundario); border-radius: .5rem; }

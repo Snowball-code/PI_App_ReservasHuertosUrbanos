@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservar un recurso · Huerta Común</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+<header>
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Huerta Común</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="reservar.html">Reservar</a></li>
+        <li class="nav-item"><a class="nav-link" href="mis-reservas.html">Mis reservas</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-outline-primary" href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="flex-grow-1">
+  <div class="container py-4">
+    <nav aria-label="Ruta de navegación" class="mb-3">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Reservar</li>
+      </ol>
+    </nav>
+    <h1 class="hc-titulo mb-1">Reservar un recurso</h1>
+    <p class="text-secondary">Elige el recurso y el día. En la actividad F5B, el calendario rellenará la fecha automáticamente.</p>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <form class="card card-body shadow-sm" aria-label="Formulario de reserva">
+          <div class="mb-3">
+            <label for="recurso" class="form-label">Recurso</label>
+            <select id="recurso" class="form-select">
+              <option>Motocultor 1</option><option>Desbrozadora 1</option><option>Pabellón</option><option>Toma de riego A</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input id="nombre" type="text" class="form-control" placeholder="Escribe tu nombre" autocomplete="name">
+          </div>
+          <div class="mb-3">
+            <label for="fecha" class="form-label">Fecha</label>
+            <input id="fecha" type="text" class="form-control" placeholder="Elige un día en el calendario" readonly>
+            <div class="form-text">Se rellena al pulsar un día disponible del calendario.</div>
+          </div>
+          <div class="mb-3">
+            <label for="franja" class="form-label">Franja horaria</label>
+            <select id="franja" class="form-select"><option>08:00 – 10:00</option><option>10:00 – 12:00</option><option>12:00 – 14:00</option></select>
+          </div>
+          <div class="mb-3">
+            <label for="horas" class="form-label">Número de horas</label>
+            <input id="horas" type="number" class="form-control" value="2" disabled>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-primary"><i class="bi bi-calendar-plus" aria-hidden="true"></i> Reservar</button>
+            <button type="reset" class="btn btn-outline-primary">Limpiar</button>
+          </div>
+        </form>
+      </div>
+      <div class="col-lg-7">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <h2 class="h5">Calendario de disponibilidad</h2>
+            <!-- Aquí se insertará el calendario programado en JavaScript (F5B) -->
+            <div id="calendario" class="hc-calendario-vacio d-flex align-items-center justify-content-center text-center p-4 text-secondary">
+              Espacio reservado para el calendario (F5B)
+            </div>
+            <h3 class="h6 mt-3">Leyenda</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge hc-estado hc-estado-disponible">Disponible</span>
+              <span class="badge hc-estado hc-estado-pendiente">Pocas plazas</span>
+              <span class="badge hc-estado hc-estado-reservado">Completo</span>
+              <span class="badge hc-estado hc-estado-nodisp">No disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="hc-footer mt-5 py-4">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-5 d-flex align-items-center gap-2">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <p class="mb-0">Huerta Común · Reservas de huertos urbanos. Proyecto Intermodular de 2º DAW.</p>
+      </div>
+      <div class="col-md-4">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><a href="index.html">Inicio</a></li>
+          <li class="list-inline-item"><a href="reservar.html">Reservar</a></li>
+          <li class="list-inline-item"><a href="mis-reservas.html">Mis reservas</a></li>
+          <li class="list-inline-item"><a href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <a href="#" class="hc-social" aria-label="Instagram de Huerta Común"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="Facebook de Huerta Común"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="YouTube de Huerta Común"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

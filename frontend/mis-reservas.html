@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis reservas · Huerta Común</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+<header>
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Huerta Común</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="reservar.html">Reservar</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="mis-reservas.html">Mis reservas</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-outline-primary" href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="flex-grow-1">
+  <div class="container py-4">
+    <nav aria-label="Ruta de navegación" class="mb-3">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Mis reservas</li>
+      </ol>
+    </nav>
+    <h1 class="hc-titulo mb-3">Mis reservas</h1>
+    <form class="row g-2 mb-4" aria-label="Filtrar reservas">
+      <div class="col-sm-6 col-md-4">
+        <label for="estado" class="form-label">Estado</label>
+        <select id="estado" class="form-select"><option>Todas</option><option>Reservado</option><option>Pendiente</option></select>
+      </div>
+      <div class="col-sm-6 col-md-3 d-flex align-items-end"><button type="button" class="btn btn-primary">Filtrar</button></div>
+    </form>
+    <div class="row row-cols-1 row-cols-md-2 g-3">
+      <div class="col"><div class="card h-100 shadow-sm"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-start">
+          <h2 class="h5">Motocultor 1</h2><span class="badge hc-estado hc-estado-reservado">Reservado</span>
+        </div>
+        <p class="mb-3 text-secondary">12/01/2027 · 08:00 – 10:00</p>
+        <a href="reservar.html" class="btn btn-outline-primary btn-sm">Modificar</a>
+        <button type="button" class="btn btn-primary btn-sm">Cancelar</button>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow-sm"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-start">
+          <h2 class="h5">Pabellón</h2><span class="badge hc-estado hc-estado-reservado">Reservado</span>
+        </div>
+        <p class="mb-3 text-secondary">20/01/2027 · 17:00 – 19:00</p>
+        <a href="reservar.html" class="btn btn-outline-primary btn-sm">Modificar</a>
+        <button type="button" class="btn btn-primary btn-sm">Cancelar</button>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow-sm"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-start">
+          <h2 class="h5">Toma de riego A</h2><span class="badge hc-estado hc-estado-pendiente">Pendiente</span>
+        </div>
+        <p class="mb-3 text-secondary">25/01/2027 · 07:00 – 08:00</p>
+        <a href="reservar.html" class="btn btn-outline-primary btn-sm">Modificar</a>
+        <button type="button" class="btn btn-primary btn-sm">Cancelar</button>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow-sm"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-start">
+          <h2 class="h5">Desbrozadora 1</h2><span class="badge hc-estado hc-estado-reservado">Reservado</span>
+        </div>
+        <p class="mb-3 text-secondary">02/02/2027 · 10:00 – 12:00</p>
+        <a href="reservar.html" class="btn btn-outline-primary btn-sm">Modificar</a>
+        <button type="button" class="btn btn-primary btn-sm">Cancelar</button>
+      </div></div></div>
+    </div>
+    <nav class="mt-4" aria-label="Paginación de reservas">
+      <ul class="pagination justify-content-center">
+        <li class="page-item disabled"><span class="page-link">Anterior</span></li>
+        <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#">Siguiente</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+<footer class="hc-footer mt-5 py-4">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-5 d-flex align-items-center gap-2">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <p class="mb-0">Huerta Común · Reservas de huertos urbanos. Proyecto Intermodular de 2º DAW.</p>
+      </div>
+      <div class="col-md-4">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><a href="index.html">Inicio</a></li>
+          <li class="list-inline-item"><a href="reservar.html">Reservar</a></li>
+          <li class="list-inline-item"><a href="mis-reservas.html">Mis reservas</a></li>
+          <li class="list-inline-item"><a href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <a href="#" class="hc-social" aria-label="Instagram de Huerta Común"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="Facebook de Huerta Común"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="YouTube de Huerta Común"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
