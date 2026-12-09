@@ -27,9 +27,9 @@ Título del issue: `Txx nombre`. Etiquetas: `tarea` y la de su fase.
 | T07 | Crear la guía visual y el prototipo de pantallas | fase-4 | 10–17 nov | 7 h | — | Prototipo navegable con 5 pantallas y guía visual justificada. | Hecha |
 | T08 | Elaborar los documentos de seguimiento y calidad | fase-4 | 16–20 nov | 6 h | T02 | Documentos y plantillas en docs/control-calidad/ listos para usar. | Hecha |
 | T09 | Entregar la Fase 4 (documento y vídeo) | fase-4 | 19–22 nov | 5 h | T07, T08 | PDF y vídeo entregados con el enlace comprobado. | Hecha |
-| T10 | Implementar el registro, el acceso y los roles | fase-5 | 5-8 dic | 8 h | T05, T06 | Tres usuarios de prueba acceden solo a su zona y los accesos cruzados se rechazan. | En curso |
-| T11 | Maquetar las pantallas con HTML y Bootstrap | fase-5 | 7–15 dic | 6 h | T07 | Pantallas navegables a 360 y 1366 px sin desplazamiento horizontal. | Pendiente |
-| T12 | Aplicar estilos externos y preparar recursos multimedia | fase-5 | 7–15 dic | 4 h | T11 | Hoja de estilos externa aplicada y lista de recursos con formato y licencia. | Pendiente |
+| T10 | Implementar el registro, el acceso y los roles | fase-5 | 5-8 dic | 8 h | T05, T06 | Tres usuarios de prueba acceden solo a su zona y los accesos cruzados se rechazan. | Hecha |
+| T11 | Maquetar las pantallas con HTML y Bootstrap | fase-5 | 7–15 dic | 6 h | T07 | Pantallas navegables a 360 y 1366 px sin desplazamiento horizontal. | En curso |
+| T12 | Aplicar estilos externos y preparar recursos multimedia | fase-5 | 7–15 dic | 4 h | T11 | Hoja de estilos externa aplicada y lista de recursos con formato y licencia. | En curso |
 
 
 
