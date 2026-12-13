@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · Huerta Común</title>
+  <meta name="description" content="Huerta Común: reserva maquinaria, riego y zonas comunes de tu huerto urbano municipal en Elche.">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+<header class="bg-white border-bottom">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+        <img src="img/logo.png" alt="" width="62" height="56">
+        <span>
+          <span class="d-block fs-4 lh-1">Huerta Común</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav nav-pills ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link rounded-pill px-3" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link rounded-pill px-3" href="reservar.html">Disponibilidad</a></li>
+          <li class="nav-item"><a class="nav-link rounded-pill px-3" href="mis-reservas.html">Mis reservas <span class="badge rounded-pill text-bg-primary ms-1">2</span></a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-outline-primary rounded-pill px-3" href="acceso.html">Iniciar sesión</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="flex-grow-1">
+  <div class="container py-4">
+    <nav aria-label="Ruta de navegación" class="mb-3">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item"><a href="acceso.html">Iniciar sesión</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Crear cuenta</li>
+      </ol>
+    </nav>
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <div class="text-center mb-4">
+          <img src="img/logo.png" alt="" width="79" height="72" class="mb-2">
+          <h1 class="h2 mb-1">Crear cuenta</h1>
+          <p class="hc-subtitulo mb-0">Regístrate como vecino o vecina del Huerto Urbano Travalón.</p>
+        </div>
+        <form class="card rounded-4 shadow-sm card-body p-4" aria-label="Crear cuenta" novalidate>
+          <div class="mb-3">
+            <label for="nombre-alta" class="form-label">Nombre y apellidos</label>
+            <input id="nombre-alta" type="text" class="form-control" autocomplete="name" placeholder="Escribe tu nombre" required>
+          </div>
+          <div class="mb-3">
+            <label for="email-alta" class="form-label">Correo electrónico</label>
+            <input id="email-alta" type="email" class="form-control" autocomplete="email" placeholder="nombre@correo.es" required>
+          </div>
+          <div class="mb-3">
+            <label for="clave-alta" class="form-label">Contraseña</label>
+            <input id="clave-alta" type="password" class="form-control" autocomplete="new-password" minlength="8" aria-describedby="ayuda-clave" required>
+            <div id="ayuda-clave" class="form-text">Mínimo 8 caracteres.</div>
+          </div>
+          <div class="mb-3">
+            <label for="clave-repetir" class="form-label">Repite la contraseña</label>
+            <input id="clave-repetir" type="password" class="form-control" autocomplete="new-password" minlength="8" required>
+          </div>
+          <div class="form-check mb-3">
+            <input id="acepto" type="checkbox" class="form-check-input" required>
+            <label for="acepto" class="form-check-label">Acepto las normas de uso del huerto y el tratamiento de mis datos.</label>
+          </div>
+          <button type="button" class="btn btn-primary btn-lg w-100"><i class="bi bi-person-plus" aria-hidden="true"></i> Crear cuenta</button>
+        </form>
+        <p class="text-center mt-3 mb-0">¿Ya tienes cuenta? <a href="acceso.html" class="fw-semibold">Iniciar sesión</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="hc-footer mt-5 py-4">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-5 d-flex align-items-center gap-2">
+        <img src="img/logo.png" alt="" width="35" height="32">
+        <p class="mb-0">Reservas de huertos urbanos | Proyecto Intermodular de 2º DAW.</p>
+      </div>
+      <div class="col-md-4">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><a href="index.html">Inicio</a></li>
+          <li class="list-inline-item"><a href="reservar.html">Disponibilidad</a></li>
+          <li class="list-inline-item"><a href="mis-reservas.html">Mis reservas</a></li>
+          <li class="list-inline-item"><a href="acceso.html">Iniciar sesión</a></li>
+          <li class="list-inline-item"><a href="registro.html">Crear cuenta</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <a href="#" class="hc-social" aria-label="Instagram de Huerta Común"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="Facebook de Huerta Común"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="hc-social" aria-label="YouTube de Huerta Común"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
