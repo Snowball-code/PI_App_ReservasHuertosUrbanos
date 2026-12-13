@@ -8,11 +8,11 @@ T06,"Entorno local, PHP y hosting",EX,2026-11-28,2026-11-29,4,T01,hecha
 T07,Guía visual y prototipo,F4,2026-11-10,2026-11-17,7,,hecha
 T08,Documentos de seguimiento,F4,2026-11-16,2026-11-20,6,T02,hecha
 T09,Entrega Fase 4,F4,2026-11-19,2026-11-22,5,"T07,T08",hecha
-T10,Autenticación y roles,F5,2026-12-05,2026-12-08,8,"T05,T06",pendiente
-T11,"Maqueta HTML, Bootstrap y estilos",F5,2026-12-07,2026-12-15,8,T07,pendiente
-T13,JS: calendario y validación,F5,2026-12-14,2026-12-19,6,T11,pendiente
+T10,Autenticación y roles,F5,2026-12-05,2026-12-08,8,"T05,T06",hecha
+T11,"Maqueta HTML, Bootstrap y estilos",F5,2026-12-07,2026-12-15,8,T07,hecha
+T13,JS: calendario y validación,F5,2026-12-14,2026-12-23,6,T11,en curso
 T14,Integrar interfaz con roles,F6,2026-12-21,2026-12-22,3,"T10,T11",pendiente
-T15,Documento y vídeo Fase 5,F5,2026-12-17,2026-12-20,6,"T11,T13",pendiente
+T15,Documento y vídeo Fase 5,F5,2026-12-24,2026-12-27,6,"T11,T13",pendiente
 T16,Gestión de recursos (CRUD),F6,2026-12-22,2026-12-25,5,T10,pendiente
 T17,Consulta de disponibilidad,F6,2026-12-25,2026-12-27,3,"T13,T16",pendiente
 T18,Reservas (crear/modif./cancelar),F6,2026-12-27,2026-12-31,5,T17,pendiente
