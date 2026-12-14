@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba: delegación de eventos · Huerta Común</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <link href="css/calendario.css" rel="stylesheet">
+</head>
+<body>
+<main class="container py-4">
+  <h1 class="h3">Prueba: delegación de eventos</h1>
+  <p class="hc-subtitulo">Página de prueba del calendario con <code>delegacion_eventos.js</code>.</p>
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <div class="d-flex flex-wrap align-items-end gap-2 mb-3">
+        <button id="mes-anterior" type="button" class="btn btn-outline-primary" aria-label="Mes anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+        <div><label for="selector-mes" class="form-label mb-0">Mes</label><select id="selector-mes" class="form-select"></select></div>
+        <div><label for="selector-anio" class="form-label mb-0">Año</label><select id="selector-anio" class="form-select"></select></div>
+        <button id="mes-siguiente" type="button" class="btn btn-outline-primary" aria-label="Mes siguiente"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <div id="calendario"></div>
+      <h2 class="h6 mt-3">Leyenda</h2>
+      <div id="leyenda" class="d-flex flex-wrap gap-2">
+        <span class="badge hc-estado hc-estado-disponible">Libre: quedan franjas</span>
+        <span class="badge hc-estado hc-estado-pendiente">Pocas: queda 1</span>
+        <span class="badge hc-estado hc-estado-reservado">Completo</span>
+        <span class="badge hc-estado hc-estado-nodisp">No disponible</span>
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <label for="fecha" class="form-label">Fecha de la reserva</label>
+      <input id="fecha" type="text" class="form-control mb-3" readonly placeholder="Elige un día en el calendario">
+      <div id="detalle-dia" aria-live="polite"></div>
+      <div id="mensaje" class="alert alert-warning d-none mt-3" role="alert"></div>
+    </div>
+  </div>
+</main>
+<script src="js/datos-prueba.js"></script>
+<script src="js/delegacion_eventos.js"></script>
+</body>
+</html>
