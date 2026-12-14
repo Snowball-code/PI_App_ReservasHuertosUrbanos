@@ -1,0 +1,21 @@
+/* Estilos del calendario (F5B). Los selectores llevan «.calendario td» para ganar en especificidad a las celdas de .table de Bootstrap, que pintan su propio fondo.
+   Los colores son las variables de la guía de estilo definidas en styles.css.
+   Se usan clases propias porque Bootstrap no tiene estados de reserva. */
+.calendario { table-layout: fixed; text-align: center; background: var(--hc-blanco); }
+.calendario td { height: 3.4rem; vertical-align: middle; padding: .15rem; }
+.calendario .cabecera-mes { font-family: var(--hc-fuente-titulos); font-size: 1.15rem; }
+.calendario small { display: block; font-size: .68rem; line-height: 1.1; }
+
+.dia-otro-mes { color: #8A938A; }
+.dia-hoy { outline: 2px solid var(--hc-primario); outline-offset: -2px; font-weight: 700; }
+
+.calendario td.dia-disponible   { background: var(--hc-disponible-bg); color: var(--hc-disponible-tx); }
+.calendario td.dia-pocas        { background: var(--hc-pendiente-bg);  color: var(--hc-pendiente-tx); }
+.calendario td.dia-completo     { background: var(--hc-reservado-bg);  color: var(--hc-reservado-tx); }
+.calendario td.dia-nodisponible { background: var(--hc-nodisp-bg);     color: var(--hc-nodisp-tx); }
+
+.dia-reservable   { cursor: pointer; }
+/* !important: el día seleccionado debe ganar a los colores de estado */
+.calendario td.dia-seleccionado { background: var(--hc-primario) !important; color: #FFFFFF !important; }
+/* Resaltado al pasar el ratón: lo añade y lo quita JavaScript (apartado 2.6); no afecta al seleccionado */
+.calendario td.dia-resaltado    { background: var(--hc-secundario); color: var(--hc-texto); }
