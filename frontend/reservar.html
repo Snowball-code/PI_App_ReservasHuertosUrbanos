@@ -71,9 +71,16 @@
             <label for="horas" class="form-label">Número de horas</label>
             <input id="horas" type="number" class="form-control" value="2" disabled>
           </div>
+          <div class="bg-body border rounded-3 p-3 mb-3">
+            <p class="fw-semibold small hc-acento mb-2"><i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i> Prevención de riesgos y normas de uso</p>
+            <div class="form-check mb-0">
+              <input id="acepto-normas" type="checkbox" class="form-check-input" required>
+              <label for="acepto-normas" class="form-check-label">He leído y acepto las normas de seguridad de uso de maquinaria del Huerto Urbano Travalón y me comprometo a devolverla limpia.</label>
+            </div>
+          </div>
           <div class="d-flex gap-2">
-            <button type="button" class="btn btn-primary"><i class="bi bi-calendar-plus" aria-hidden="true"></i> Reservar</button>
-            <button type="reset" class="btn btn-outline-primary">Limpiar</button>
+            <button type="button" class="btn btn-primary"><i class="bi bi-calendar-plus" aria-hidden="true"></i> Comfirmar reserva</button>
+            <button type="reset" class="btn btn-outline-primary">Cancelar</button>
           </div>
         </form>
       </div>
@@ -89,23 +96,23 @@
             <span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span> <span class="badge rounded-pill hc-estado hc-estado-pendiente"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Pocas plazas</span> <span class="badge rounded-pill hc-estado hc-estado-reservado"><i class="bi bi-clock-fill" aria-hidden="true"></i> Completo</span> <span class="badge rounded-pill hc-estado hc-estado-nodisp"><i class="bi bi-slash-circle" aria-hidden="true"></i> No disponible</span>
           </div>
         </div>
+        <!-- Detalle del día elegido y mensajes (los rellenará el calendario en F5B) -->
+        <section class="mt-4" aria-labelledby="franjas">
+          <h2 id="franjas" class="h4">Franjas del día (ejemplo)</h2>
+          <div id="detalle-dia" aria-live="polite">
+            <ul class="list-group rounded-4 shadow-sm">
+            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">08:00 – 10:00</span><span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span><button type="button" class="btn btn-primary btn-sm">Reservar</button></li>
+            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">10:00 – 12:00</span><span class="badge rounded-pill hc-estado hc-estado-reservado"><i class="bi bi-clock-fill" aria-hidden="true"></i> Reservado</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
+            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">12:00 – 14:00</span><span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span><button type="button" class="btn btn-primary btn-sm">Reservar</button></li>
+            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">14:00 – 16:00</span><span class="badge rounded-pill hc-estado hc-estado-pendiente"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Pendiente</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
+            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">16:00 – 18:00</span><span class="badge rounded-pill hc-estado hc-estado-nodisp"><i class="bi bi-slash-circle" aria-hidden="true"></i> No disponible</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
+            </ul>
+          </div>
+          <div id="mensaje" class="alert alert-warning d-none mt-3" role="alert"></div>
+        </section>
       </div>
     </div>
 
-    <!-- Detalle del día elegido y mensajes (los rellenará el calendario en F5B) -->
-    <section class="mt-4" aria-labelledby="franjas">
-      <h2 id="franjas" class="h4">Franjas del día (ejemplo)</h2>
-      <div id="detalle-dia" aria-live="polite">
-        <ul class="list-group rounded-4 shadow-sm">
-        <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">08:00 – 10:00</span><span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span><button type="button" class="btn btn-primary btn-sm">Reservar</button></li>
-        <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">10:00 – 12:00</span><span class="badge rounded-pill hc-estado hc-estado-reservado"><i class="bi bi-clock-fill" aria-hidden="true"></i> Reservado</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
-        <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">12:00 – 14:00</span><span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span><button type="button" class="btn btn-primary btn-sm">Reservar</button></li>
-        <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">14:00 – 16:00</span><span class="badge rounded-pill hc-estado hc-estado-pendiente"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Pendiente</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
-        <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">16:00 – 18:00</span><span class="badge rounded-pill hc-estado hc-estado-nodisp"><i class="bi bi-slash-circle" aria-hidden="true"></i> No disponible</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
-        </ul>
-      </div>
-      <div id="mensaje" class="alert alert-warning d-none mt-3" role="alert"></div>
-    </section>
   </div>
 </main>
 <footer class="hc-footer mt-5 py-4">
