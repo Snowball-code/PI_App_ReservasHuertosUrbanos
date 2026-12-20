@@ -26,7 +26,7 @@ HTML, Bootstrap y JavaScript en el cliente; PHP con PDO en el servidor; MySQL/Ma
 
 ## Estado actual
 
-Fase 5: T10 (Implementar el registro, el acceso y los roles) en curso
+T10 y F5A terminadas; F5B en curso
 
 ## Documentación
 
