@@ -49,7 +49,7 @@ h1, h2, h3, h4, .navbar-brand { font-family: var(--hc-fuente-titulos); font-weig
 .list-group { --bs-list-group-bg: var(--hc-blanco); }
 .modal { --bs-modal-bg: var(--hc-blanco); }
 .pagination { --bs-pagination-bg: var(--hc-blanco); }
-.form-control, .form-select { background-color: var(--hc-blanco); }
+.form-control, .form-select, .form-check-input:not(:checked) { background-color: var(--hc-blanco); }
 
 /* Menú con la opción activa en «píldora» verde, como en el prototipo */
 .nav-pills { --bs-nav-pills-link-active-bg: var(--hc-primario); }
@@ -94,3 +94,13 @@ h1, h2, h3, h4, .navbar-brand { font-family: var(--hc-fuente-titulos); font-weig
 
 /* Hueco reservado para el calendario que se programará en F5B */
 .hc-calendario-vacio { min-height: 280px; border: 2px dashed var(--hc-secundario); border-radius: .5rem; }
+
+/* Caso justificado: el color de acento de la guía (avisos) no existe como clase de Bootstrap */
+.hc-acento { color: var(--hc-acento); }
+
+/* Caso justificado: etiqueta pequeña en mayúsculas con la tipografía de texto, no la de títulos (Bootstrap aplica Fraunces a todos los h1-h4) */
+.hc-etiqueta { font-family: var(--hc-fuente-texto); }
+
+/* Casillas y radios marcados en el verde de la guía (Bootstrap los pinta con su azul por defecto) */
+.form-check-input:checked { background-color: var(--hc-primario); border-color: var(--hc-primario); }
+.form-check-input:focus { border-color: var(--hc-primario); box-shadow: 0 0 0 .25rem rgba(49, 125, 78, .25); }
