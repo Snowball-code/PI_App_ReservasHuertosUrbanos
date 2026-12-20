@@ -12,7 +12,7 @@ T10,Autenticación y roles,F5,2026-12-05,2026-12-08,8,"T05,T06",hecha
 T11,"Maqueta HTML, Bootstrap y estilos",F5,2026-12-07,2026-12-15,8,T07,hecha
 T13,JS: calendario y validación,F5,2026-12-14,2026-12-20,6,T11,hecha
 T14,Integrar interfaz con roles,F6,2026-12-21,2026-12-22,3,"T10,T11",pendiente
-T15,Documento y vídeo Fase 5,F5,2026-12-20,2026-12-27,6,"T11,T13",En curso
+T15,Documento y vídeo Fase 5,F5,2026-12-20,2026-12-20,6,"T11,T13",Hecha
 T16,Gestión de recursos (CRUD),F6,2026-12-22,2026-12-25,5,T10,pendiente
 T17,Consulta de disponibilidad,F6,2026-12-25,2026-12-27,3,"T13,T16",pendiente
 T18,Reservas (crear/modif./cancelar),F6,2026-12-27,2026-12-31,5,T17,pendiente
