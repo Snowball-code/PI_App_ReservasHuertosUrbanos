@@ -8,6 +8,7 @@
   <link href="css/bootstrap.min.css" rel="stylesheet">
   <link href="css/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/styles.css" rel="stylesheet">
+  <link href="css/calendario.css" rel="stylesheet">
   <link rel="icon" href="img/favicon.png" type="image/png">
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -79,18 +80,22 @@
             </div>
           </div>
           <div class="d-flex gap-2">
-            <button type="button" class="btn btn-primary"><i class="bi bi-calendar-plus" aria-hidden="true"></i> Comfirmar reserva</button>
-            <button type="reset" class="btn btn-outline-primary">Cancelar</button>
+            <button type="button" class="btn btn-primary"><i class="bi bi-calendar-plus" aria-hidden="true"></i> Reservar</button>
+            <button type="reset" class="btn btn-outline-primary">Limpiar</button>
           </div>
         </form>
       </div>
       <div class="col-lg-7">
         <div class="card rounded-4 shadow-sm card-body">
           <h2 class="h4">Calendario de disponibilidad</h2>
-          <!-- Aquí se insertará el calendario programado en JavaScript (F5B) -->
-          <div id="calendario" class="hc-calendario-vacio d-flex align-items-center justify-content-center text-center p-4 text-secondary">
-            Espacio reservado para el calendario (F5B)
+          <div class="d-flex flex-wrap align-items-end gap-2 mb-3">
+            <button id="mes-anterior" type="button" class="btn btn-outline-primary" aria-label="Mes anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+            <div><label for="selector-mes" class="form-label mb-0">Mes</label><select id="selector-mes" class="form-select"></select></div>
+            <div><label for="selector-anio" class="form-label mb-0">Año</label><select id="selector-anio" class="form-select"></select></div>
+            <button id="mes-siguiente" type="button" class="btn btn-outline-primary" aria-label="Mes siguiente"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
           </div>
+          <!-- El calendario lo dibuja js/delegacion_eventos.js -->
+          <div id="calendario"></div>
           <h3 class="h6 mt-3">Leyenda</h3>
           <div class="d-flex flex-wrap gap-2">
             <span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span> <span class="badge rounded-pill hc-estado hc-estado-pendiente"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Pocas plazas</span> <span class="badge rounded-pill hc-estado hc-estado-reservado"><i class="bi bi-clock-fill" aria-hidden="true"></i> Completo</span> <span class="badge rounded-pill hc-estado hc-estado-nodisp"><i class="bi bi-slash-circle" aria-hidden="true"></i> No disponible</span>
@@ -98,17 +103,9 @@
         </div>
         <!-- Detalle del día elegido y mensajes (los rellenará el calendario en F5B) -->
         <section class="mt-4" aria-labelledby="franjas">
-          <h2 id="franjas" class="h4">Franjas del día (ejemplo)</h2>
-          <div id="detalle-dia" aria-live="polite">
-            <ul class="list-group rounded-4 shadow-sm">
-            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">08:00 – 10:00</span><span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span><button type="button" class="btn btn-primary btn-sm">Reservar</button></li>
-            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">10:00 – 12:00</span><span class="badge rounded-pill hc-estado hc-estado-reservado"><i class="bi bi-clock-fill" aria-hidden="true"></i> Reservado</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
-            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">12:00 – 14:00</span><span class="badge rounded-pill hc-estado hc-estado-disponible"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Disponible</span><button type="button" class="btn btn-primary btn-sm">Reservar</button></li>
-            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">14:00 – 16:00</span><span class="badge rounded-pill hc-estado hc-estado-pendiente"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Pendiente</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
-            <li class="list-group-item d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">16:00 – 18:00</span><span class="badge rounded-pill hc-estado hc-estado-nodisp"><i class="bi bi-slash-circle" aria-hidden="true"></i> No disponible</span><button type="button" class="btn btn-primary btn-sm" disabled>Reservar</button></li>
-            </ul>
-          </div>
-          <div id="mensaje" class="alert alert-warning d-none mt-3" role="alert"></div>
+          <h2 id="franjas" class="h4">Franjas del día</h2>
+          <div id="detalle-dia" aria-live="polite"><p class="text-secondary">Pulsa un día del calendario para ver sus franjas.</p></div>
+      <div id="mensaje" class="alert alert-warning d-none mt-3" role="alert"></div>
         </section>
       </div>
     </div>
@@ -139,5 +136,7 @@
   </div>
 </footer>
 <script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/datos-prueba.js"></script>
+<script src="js/delegacion_eventos.js"></script>
 </body>
 </html>

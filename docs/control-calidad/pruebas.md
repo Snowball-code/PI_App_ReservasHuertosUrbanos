@@ -36,3 +36,22 @@ Identificador, funcionalidad o requisito, procedimiento, resultado esperado, res
 | CP19 | Adjudicación solapada de parcela (RF06, RF08b) | Adjudicar una parcela que ya tiene una concesión vigente; después, desde dos sesiones del coordinador, adjudicar la misma parcela a la vez. | Solo una concesión queda vigente y la otra adjudicación se rechaza con un mensaje claro. |  | Pendiente |  |  |
 | CP20 | Renovación solapada de parcela (RF06, RF08b) | Renovar una concesión con un periodo que coincide con otra vigente o futura de la misma parcela; renovar también con un periodo contiguo válido. | La renovación solapada se rechaza; la contigua válida se acepta y el histórico se conserva. |  | Pendiente |  |  |
 | CP21 | Restricción de la base de datos (RF08, RF08b) | Desde phpMyAdmin, intentar insertar una segunda reserva de la misma franja y una segunda concesión vigente de la misma parcela. | La base de datos rechaza ambas inserciones por la restricción única. |  | Pendiente |  |  |
+
+## Pruebas de F5B: calendario de reservas (T13)
+
+| ID | Funcionalidad o requisito | Procedimiento | Resultado esperado | Resultado obtenido | Estado | Fecha | Incidencia |
+|---|---|---|---|---|---|---|---|
+| CAL01 | Febrero de 2027 | Elegir febrero de 2027. | 28 días y el día 1 en lunes. | 28 días y el día 1 cae en lunes. | Correcta | 14/12/2026 |  |
+| CAL02 | Febrero de 2028 (bisiesto) | Elegir febrero de 2028. | 29 días y el día 1 en martes. | 29 días y el día 1 cae en martes. | Correcta | 14/12/2026 |  |
+| CAL03 | Mes que empieza en domingo | Elegir agosto de 2027. | 31 días y el día 1 en la última columna. | 31 días y el día 1 en la columna del domingo. | Correcta | 14/12/2026 |  |
+| CAL04 | Cambio de año hacia delante | En diciembre de 2026, pulsar la flecha derecha. | Enero de 2027 y el año cambia en el desplegable. | Aparece enero de 2027 y el desplegable pasa a 2027. | Correcta | 14/12/2026 |  |
+| CAL05 | Cambio de año hacia atrás | En enero de 2027, pulsar la flecha izquierda. | Diciembre de 2026 y el año cambia. | Aparece diciembre de 2026 y el desplegable pasa a 2026. | Correcta | 14/12/2026 |  |
+| CAL06 | Clic en un día completo | Pulsar el 12/01/2027. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso de que está completo. | Correcta | 14/12/2026 |  |
+| CAL07 | Clic en un día cerrado | Pulsar el 06/01/2027. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso festivo(Reyes). | Correcta | 14/12/2026 |  |
+| CAL08 | Clic en un día pasado | Pulsar un día anterior a hoy. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso. | Correcta | 14/12/2026 |  |
+| CAL09 | Cambio de selección | Pulsar un día libre y luego otro. | Solo el último queda seleccionado y la consola lo registra. | Un solo día seleccionado; la consola muestra «Día seleccionado». | Correcta | 14/12/2026 |  |
+| CAL10 | Relleno del formulario | Pulsar un día libre. | El campo fecha se rellena y se ven las franjas. | El campo fecha se rellena en dd/mm/aaaa y salen las franjas. | Correcta | 14/12/2026 |  |
+| CAL11 | Resaltado al pasar el ratón | Pasar el ratón por un día libre, por el seleccionado y por uno no disponible. | Solo se resalta el libre no seleccionado. | Solo cambia de color el día libre no seleccionado. | Correcta | 14/12/2026 |  |
+| CAL12 | Estados con indicación visible | Mirar un mes con todos los estados. | Cada día lleva color y texto, y hay leyenda. | Cada día tiene color y texto, y se ve la leyenda. | Correcta | 14/12/2026 |  |
+| CAL13 | Misma conducta en las dos versiones | Repetir CAL06–CAL11 en las dos páginas de prueba. | Resultados iguales. | Resultados iguales en `prueba_delegacion.html` y `prueba_eventos_por_dia.html`. | Correcta | 14/12/2026 |  |
+| CAL14 | Eventos tras cambiar de mes | Cambiar de mes y pulsar un día. | Sigue funcionando. | Funciona en cualquier mes tras navegar. | Correcta | 14/12/2026 |  |
