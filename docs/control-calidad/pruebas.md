@@ -47,7 +47,7 @@ Identificador, funcionalidad o requisito, procedimiento, resultado esperado, res
 | CAL04 | Cambio de año hacia delante | En diciembre de 2026, pulsar la flecha derecha. | Enero de 2027 y el año cambia en el desplegable. | Aparece enero de 2027 y el desplegable pasa a 2027. | Correcta | 14/12/2026 |  |
 | CAL05 | Cambio de año hacia atrás | En enero de 2027, pulsar la flecha izquierda. | Diciembre de 2026 y el año cambia. | Aparece diciembre de 2026 y el desplegable pasa a 2026. | Correcta | 14/12/2026 |  |
 | CAL06 | Clic en un día completo | Pulsar el 12/01/2027. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso de que está completo. | Correcta | 14/12/2026 |  |
-| CAL07 | Clic en un día cerrado | Pulsar el 06/01/2027. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso de que está cerrado. | Correcta | 14/12/2026 |  |
+| CAL07 | Clic en un día cerrado | Pulsar el 06/01/2027. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso festivo(Reyes). | Correcta | 14/12/2026 |  |
 | CAL08 | Clic en un día pasado | Pulsar un día anterior a hoy. | No se selecciona y aparece el motivo. | No se selecciona y sale el aviso. | Correcta | 14/12/2026 |  |
 | CAL09 | Cambio de selección | Pulsar un día libre y luego otro. | Solo el último queda seleccionado y la consola lo registra. | Un solo día seleccionado; la consola muestra «Día seleccionado». | Correcta | 14/12/2026 |  |
 | CAL10 | Relleno del formulario | Pulsar un día libre. | El campo fecha se rellena y se ven las franjas. | El campo fecha se rellena en dd/mm/aaaa y salen las franjas. | Correcta | 14/12/2026 |  |
