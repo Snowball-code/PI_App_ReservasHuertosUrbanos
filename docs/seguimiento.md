@@ -10,5 +10,5 @@ Rellenar cada domingo.
 | 23–29 nov | 15 | 15 | T05 - T06 | |  Se reduce la desviación inicial al 20 % dentro de lo previsto |
 | 30–06 dic | 8 | 4 | | | exámenes; T10 empezada |
 | 07–13 dic | 15 | 15 | T10 - T11 | | T10 cerrada y F5A terminada: prototipo con 5 páginas, Lighthouse 100 en accesibilidad, HTML validado. F5B (calendario) empezada. |
-
+| 14–20 dic | 6 | 8 | T13 | | Calendario de F5B programado y probado (14 pruebas CAL01–CAL14 correctas). Documento técnico y vídeo de F5B en curso. |
 
