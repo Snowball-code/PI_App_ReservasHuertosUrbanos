@@ -34,6 +34,16 @@ final class Auth
         $email     = strtolower(trim((string) ($datos['email'] ?? '')));
         $clave     = (string) ($datos['clave'] ?? '');
         $clave2    = (string) ($datos['clave2'] ?? '');
+        $telefono  = trim((string) ($datos['telefono'] ?? ''));
+        $acepto    = isset($datos['acepto']);
+
+
+        if ($telefono !== '' && !preg_match('/^[0-9 +]{9,20}$/', $telefono)) {
+            $errores[] = 'El teléfono no es válido.';
+        }
+        if (!$acepto) {
+            $errores[] = 'Debes aceptar las normas de uso.';
+        }
 
         $errores = [];
         if ($nombre === '' || mb_strlen($nombre) > 100) {
@@ -64,14 +74,15 @@ final class Auth
 
         try {
             $alta = $pdo->prepare(
-                "INSERT INTO usuario (nombre, apellidos, email, password_hash, rol)
-                 VALUES (:nombre, :apellidos, :email, :hash, 'vecino')"
+                "INSERT INTO usuario (nombre, apellidos, email, password_hash, telefono, rol)
+                 VALUES (:nombre, :apellidos, :email, :hash, :telefono, 'vecino')"
             );
             $alta->execute([
                 ':nombre'    => $nombre,
                 ':apellidos' => $apellidos,
                 ':email'     => $email,
-                ':hash'      => password_hash($clave, PASSWORD_DEFAULT),   // nunca se guarda la contraseña en claro
+                ':hash'      => password_hash($clave, PASSWORD_DEFAULT),
+                ':telefono'  => $telefono !== '' ? $telefono : null,
             ]);
         } catch (PDOException $ex) {
             if ($ex->getCode() === '23000') {   // correo duplicado detectado por la restricción UNIQUE
@@ -96,7 +107,20 @@ final class Auth
 
         self::arrancarSesion();
         session_regenerate_id(true);   // nuevo identificador de sesión al entrar
-        $_SESSION['usuario'] = ['id' => (int) $u['id'], 'nombre' => $u['nombre'], 'rol' => $u['rol']];
+
+        // Cookie funcional: se lee el último acceso anterior y se guarda el de ahora
+        $anterior = $_COOKIE['ultimo_acceso'] ?? null;
+        setcookie('ultimo_acceso', date('d/m/Y H:i'), [
+            'expires'  => time() + 60 * 60 * 24 * 30,   // caduca en 30 días
+            'path'     => '/',
+            'httponly' => true,
+            'samesite' => 'Lax',
+        ]);
+
+        $_SESSION['usuario'] = [
+            'id' => (int) $u['id'], 'nombre' => $u['nombre'], 'rol' => $u['rol'],
+            'anterior' => $anterior,
+        ];
         return true;
     }
 
