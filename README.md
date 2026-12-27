@@ -24,9 +24,38 @@ Hoy la solicitud de parcelas, el cálculo del baremo y la reserva de recursos co
 
 HTML, Bootstrap y JavaScript en el cliente; PHP con PDO en el servidor; MySQL/MariaDB (InnoDB); desarrollo local con XAMPP y despliegue de demostración en InfinityFree.
 
+## Cómo ejecutarlo en local (XAMPP)
+
+1. Instala XAMPP y arranca **Apache** y **MySQL** desde su panel.
+2. Copia la carpeta del proyecto en `C:\xampp\htdocs\huerta-comun`.
+3. Abre phpMyAdmin (`http://localhost/phpmyadmin`) y crea una base de datos llamada `huerta_comun` con cotejamiento `utf8mb4_general_ci`.
+4. Selecciona esa base de datos, ve a **Importar** y elige el archivo `bd/reservas.sql`.
+5. Copia `config/config.example.php` como `config/config.php`. En XAMPP los valores por defecto sirven (usuario `root`, contraseña vacía).
+6. Abre `http://localhost/huerta-comun/public/login.php`.
+
+## Usuarios de prueba
+
+Datos ficticios, solo para demostración. Los tres tienen la misma contraseña: `Prueba-12345`.
+
+| Rol | Correo |
+|---|---|
+| Vecino | vecino@prueba.test |
+| Coordinador | coordinador@prueba.test |
+| Técnico municipal | tecnico@prueba.test |
+
+Cada rol entra en su propia página tras iniciar sesión. Si un rol intenta abrir la página de otro, el servidor responde con "Acceso denegado".
+
+## Estructura
+
+- `public/`: páginas PHP que se abren en el navegador.
+- `src/`: lógica del servidor (`Auth.php`, `Database.php`) y plantillas comunes en `src/includes/` (cabecera, menú por rol y pie).
+- `frontend/`: maqueta HTML, estilos, imágenes y calendario en JavaScript de la Fase 5.
+- `bd/`: script SQL con la estructura, datos de ejemplo y usuarios de prueba.
+- `docs/`: documentación del proyecto.
+
 ## Estado actual
 
-T10 y F5A terminadas; F5B en curso
+Fase 6 (servidor, persistencia e integración) en curso: acceso con roles, sesiones y cookie funcionales.
 
 ## Documentación
 
@@ -38,6 +67,7 @@ T10 y F5A terminadas; F5B en curso
 - [Seguimiento semanal](docs/seguimiento.md)
 - [Arquitectura preliminar](docs/tecnica/arquitectura.md)
 - [Control de solapamientos (bloqueo y restricciones)](docs/tecnica/control-solapamientos.md)
+- [Autenticación y roles](docs/tecnica/autenticacion-y-roles.md)
 - [Control de calidad y seguimiento (Fase 4)](docs/control-calidad/README.md)
 - [Tablero de tareas: cómo se organiza](docs/tablero-tareas-iniciales.md)
 
