@@ -34,6 +34,8 @@ final class Auth
         $email     = strtolower(trim((string) ($datos['email'] ?? '')));
         $clave     = (string) ($datos['clave'] ?? '');
         $clave2    = (string) ($datos['clave2'] ?? '');
+        $telefono  = trim((string) ($datos['telefono'] ?? ''));
+        $acepto    = isset($datos['acepto']);
 
         $errores = [];
         if ($nombre === '' || mb_strlen($nombre) > 100) {
