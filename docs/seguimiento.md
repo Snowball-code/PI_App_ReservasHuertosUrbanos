@@ -11,4 +11,5 @@ Rellenar cada domingo.
 | 30–06 dic | 8 | 4 | | | exámenes; T10 empezada |
 | 07–13 dic | 15 | 15 | T10 - T11 | | T10 cerrada y F5A terminada: prototipo con 5 páginas, Lighthouse 100 en accesibilidad, HTML validado. F5B (calendario) empezada. |
 | 14–20 dic | 6 | 8 | T13 - T15| | Calendario de F5B programado y probado (14 pruebas CAL01–CAL14 correctas). Documento técnico y vídeo de F5B terminada. |
+| 21–27 dic | 11 | 3 | T14 | | Se publica el enunciado de F6 (entrega 24/01/2027). Se termina T14: includes, menú por rol, cookie de último acceso y diseño de login y registro. El resto de la semana sin horas de proyecto por trabajo y FE. |
 
